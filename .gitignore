@@ -1,0 +1,7 @@
+salidas/
+*.onnx
+__pycache__/
+.pytest_cache/
+.venv/
+# Nunca datos reales en este repositorio: sólo la cohorte sintética.
+*.csv

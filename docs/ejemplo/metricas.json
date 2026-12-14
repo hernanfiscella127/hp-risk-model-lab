@@ -1,0 +1,194 @@
+{
+  "elegido": "logistica_l2",
+  "motivo": "Se queda la logística (más simple e interpretable): ningún otro la supera por más de 0.01 de AUC en validación cruzada dentro del período de entrenamiento.",
+  "confianza_por_modelo": {
+    "logistica_l2": {
+      "AUC": 0.6609,
+      "Accuracy": 0.905,
+      "Sensitivity": 0.0781,
+      "Specificity": 0.9918,
+      "PacientesEntrenamiento": 674,
+      "FechaEntrenamiento": "2026-12-14T17:19:17Z",
+      "Version": "V5-12m-python-logistica_l2-20261214171917",
+      "Advertencia": "Modelo experimental (Python/ONNX, logistica_l2): En pacientes nuevos el modelo NO supera al estrato ESC/ERS: usar el estrato de la guía.",
+      "Experimental": true,
+      "HorizonteMeses": 12,
+      "TipoValidacion": "validación temporal",
+      "AucInf": 0.5204,
+      "AucSup": 0.7995,
+      "AucValidacionCruzada": 0.662,
+      "ExcluidosSinSeguimiento": 126,
+      "EventosEntrenamiento": 64,
+      "CorteTemporal": "2022-03-01T00:00:00",
+      "PacientesPrueba": 206,
+      "EventosPrueba": 24,
+      "Brier": 0.0914,
+      "BrierReferencia": 0.1029,
+      "Calibracion": [
+        {
+          "Tramo": "Tercio más bajo",
+          "N": 68,
+          "ProbabilidadMedia": 0.0197,
+          "Observada": 0.1029
+        },
+        {
+          "Tramo": "Tercio medio",
+          "N": 69,
+          "ProbabilidadMedia": 0.0521,
+          "Observada": 0.058
+        },
+        {
+          "Tramo": "Tercio más alto",
+          "N": 69,
+          "ProbabilidadMedia": 0.1973,
+          "Observada": 0.1884
+        }
+      ],
+      "AucEstratoEscErs": 0.6665,
+      "AucCompera": 0.7144,
+      "PacientesComparacion": 200,
+      "AucReveal": 0.7457,
+      "PacientesReveal": 196,
+      "AucCompera20": 0.6732,
+      "PacientesCompera20": 138,
+      "Conclusion": "En pacientes nuevos el modelo NO supera al estrato ESC/ERS: usar el estrato de la guía."
+    },
+    "gradient_boosting": {
+      "AUC": 0.6516,
+      "Accuracy": 0.9021,
+      "Sensitivity": 0.0625,
+      "Specificity": 0.9902,
+      "PacientesEntrenamiento": 674,
+      "FechaEntrenamiento": "2026-12-14T17:19:17Z",
+      "Version": "V5-12m-python-gradient_boosting-20261214171917",
+      "Advertencia": "Modelo experimental (Python/ONNX, gradient_boosting): En pacientes nuevos el modelo NO supera al estrato ESC/ERS: usar el estrato de la guía.",
+      "Experimental": true,
+      "HorizonteMeses": 12,
+      "TipoValidacion": "validación temporal",
+      "AucInf": 0.5073,
+      "AucSup": 0.809,
+      "AucValidacionCruzada": 0.6359,
+      "ExcluidosSinSeguimiento": 126,
+      "EventosEntrenamiento": 64,
+      "CorteTemporal": "2022-03-01T00:00:00",
+      "PacientesPrueba": 206,
+      "EventosPrueba": 24,
+      "Brier": 0.0962,
+      "BrierReferencia": 0.1029,
+      "Calibracion": [
+        {
+          "Tramo": "Tercio más bajo",
+          "N": 68,
+          "ProbabilidadMedia": 0.0189,
+          "Observada": 0.0882
+        },
+        {
+          "Tramo": "Tercio medio",
+          "N": 69,
+          "ProbabilidadMedia": 0.0561,
+          "Observada": 0.058
+        },
+        {
+          "Tramo": "Tercio más alto",
+          "N": 69,
+          "ProbabilidadMedia": 0.1864,
+          "Observada": 0.2029
+        }
+      ],
+      "AucEstratoEscErs": 0.6665,
+      "AucCompera": 0.7144,
+      "PacientesComparacion": 200,
+      "AucReveal": 0.7457,
+      "PacientesReveal": 196,
+      "AucCompera20": 0.6732,
+      "PacientesCompera20": 138,
+      "Conclusion": "En pacientes nuevos el modelo NO supera al estrato ESC/ERS: usar el estrato de la guía."
+    }
+  },
+  "shap": [
+    {
+      "variable": "ProductoPadRvp",
+      "nombre": "PAD × RVP",
+      "media_abs_shap": 0.021545548679581365,
+      "valor_alto": "↑ más riesgo"
+    },
+    {
+      "variable": "DistanciaCaminata",
+      "nombre": "Distancia TC6M",
+      "media_abs_shap": 0.020370132031988165,
+      "valor_alto": "↓ menos riesgo"
+    },
+    {
+      "variable": "TAPSE",
+      "nombre": "TAPSE",
+      "media_abs_shap": 0.015330924713589513,
+      "valor_alto": "↓ menos riesgo"
+    },
+    {
+      "variable": "Edad",
+      "nombre": "Edad",
+      "media_abs_shap": 0.014184835312847626,
+      "valor_alto": "↑ más riesgo"
+    },
+    {
+      "variable": "ProBNP",
+      "nombre": "NT-proBNP",
+      "media_abs_shap": 0.01115592670693329,
+      "valor_alto": "↑ más riesgo"
+    },
+    {
+      "variable": "PAD",
+      "nombre": "Presión AD",
+      "media_abs_shap": 0.010856507765161059,
+      "valor_alto": "↑ más riesgo"
+    },
+    {
+      "variable": "Sexo",
+      "nombre": "Sexo",
+      "media_abs_shap": 0.009555189398662463,
+      "valor_alto": "↑ más riesgo"
+    },
+    {
+      "variable": "IndiceCardiaco",
+      "nombre": "Índice cardíaco",
+      "media_abs_shap": 0.007490494991058951,
+      "valor_alto": "↑ más riesgo"
+    },
+    {
+      "variable": "LogProBNP",
+      "nombre": "log(NT-proBNP)",
+      "media_abs_shap": 0.007103136722303186,
+      "valor_alto": "↓ menos riesgo"
+    },
+    {
+      "variable": "RatioIcRvp",
+      "nombre": "IC / RVP",
+      "media_abs_shap": 0.006025202717295303,
+      "valor_alto": "↑ más riesgo"
+    },
+    {
+      "variable": "AreaAD",
+      "nombre": "Área AD",
+      "media_abs_shap": 0.005227484607916696,
+      "valor_alto": "↓ menos riesgo"
+    },
+    {
+      "variable": "RVP",
+      "nombre": "RVP",
+      "media_abs_shap": 0.00392103152794435,
+      "valor_alto": "↑ más riesgo"
+    },
+    {
+      "variable": "ClaseFuncional",
+      "nombre": "Clase funcional OMS",
+      "media_abs_shap": 0.001918236301594537,
+      "valor_alto": "↑ más riesgo"
+    },
+    {
+      "variable": "RatioTapsePsap",
+      "nombre": "TAPSE/PSAP",
+      "media_abs_shap": 0.0018332386540937204,
+      "valor_alto": "↓ menos riesgo"
+    }
+  ]
+}
