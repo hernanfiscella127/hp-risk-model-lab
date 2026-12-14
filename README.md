@@ -65,3 +65,7 @@ tests/               pytest: metrics match the C# test cases, schema, ONNX parit
 Python 3.14 · pandas · NumPy · scikit-learn · SHAP · skl2onnx / ONNX Runtime · matplotlib · pytest. On the .NET side, the model is served with `Microsoft.ML.OnnxRuntime` behind a configuration flag (off by default, ML.NET remains the default engine).
 
 *Not a medical device. The model is experimental and is not meant to guide clinical decisions.*
+
+## License
+
+[MIT](LICENSE)
